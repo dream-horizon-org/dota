@@ -24,7 +24,7 @@
     "@mantine/spotlight": "^7.13.3",
     "@remix-run/express": "^2.14.0",
     "@remix-run/node": "^2.13.1",
-    "@remix-run/react": "^2.13.1",
+    "@remix-run/react": "^2.17.1",
     "@remix-run/serve": "^2.13.1",
     "@routes-gen/remix": "^0.3.7",
     "@tabler/icons-react": "^3.19.0",
