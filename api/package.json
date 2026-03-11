@@ -67,7 +67,7 @@
     "redis": "2.4.2",
     "sanitize-html": "^2.11.0",
     "semver": "^7.5.3",
-    "sequelize": "6.37.4",
+    "sequelize": "6.37.8",
     "shortid": "2.2.2",
     "stream-to-array": "^2.3.0",
     "streamifier": "0.1.1",
