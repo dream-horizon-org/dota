@@ -74,7 +74,7 @@
     "superagent": "^8.0.9",
     "try-json": "1.0.0",
     "wordwrap": "^1.0.0",
-    "yauzl": "2.6.0",
+    "yauzl": "3.2.1",
     "yazl": "2.2.2"
   },
   "devDependencies": {
